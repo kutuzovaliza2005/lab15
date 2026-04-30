@@ -1,0 +1,9 @@
+.section {
+    background-color: burlywood;
+    width: 20vw;
+}
+
+.section img {
+    width: 100%;
+    border-radius: 8px;
+}

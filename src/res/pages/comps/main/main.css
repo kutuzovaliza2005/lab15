@@ -1,0 +1,6 @@
+.main {
+    height : 67vh;
+    background-color: deepskyblue;
+    display: flex;
+    flex-direction: row;
+}
